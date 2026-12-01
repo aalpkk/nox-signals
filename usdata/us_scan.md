@@ -1,4 +1,4 @@
-# NOX US tarama — 2026-12-01T03:13:53Z (48 sembol, NY seans: post_close)
+# NOX US tarama — 2026-12-01T05:56:51Z (48 sembol, NY seans: premarket)
 
 
 ## SINDIRME

@@ -1,4 +1,4 @@
-# NOX US tarama — 2026-12-11T06:12:13Z (48 sembol, NY seans: premarket)
+# NOX US tarama — 2026-12-11T07:43:21Z (48 sembol, NY seans: premarket)
 
 
 ## BOLGEDE

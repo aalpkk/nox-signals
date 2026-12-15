@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_utc": "2026-12-15T10:21:00",
+  "generated_utc": "2026-12-15T12:06:58",
   "session_state_ny": "premarket",
   "symbols_ok": 48,
   "errors": {},
@@ -111,7 +111,7 @@
    "hi252": 218.65,
    "off_hi252_pct": -40.93,
    "atr14": 6.8,
-   "vol_ratio20": 0.02,
+   "vol_ratio20": 0.03,
    "last_bar_date": "2026-12-15",
    "source": "ext",
    "tags": [

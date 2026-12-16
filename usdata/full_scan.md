@@ -1,4 +1,4 @@
-# NOX US FULL SCAN — 2026-12-16 07:30Z
+# NOX US FULL SCAN — 2026-12-16 09:16Z
 Taranan: 2007 likit sembol (fiyat>$3.0, $hacim>20M)
 
 ## EN COK YUKSELENLER

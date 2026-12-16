@@ -1,55 +1,8 @@
-# NOX US PREMARKET — 2026-12-15 07:50 ET (47/48 sembolde islem)
+# NOX US PREMARKET — 2026-12-16 01:08 ET (0/48 sembolde islem)
 
-Gap referansi: onceki seans (2026-12-14) kapanisi. |gap| >= 2.0% isaretli. Yahoo premarket hacim vermez.
+Gap referansi: onceki seans (?) kapanisi. |gap| >= 2.0% isaretli. Yahoo premarket hacim vermez.
 
 | Sem | Grup | Onceki kapanis | PM son | GAP% | PM aralik | Son bar (ET) | Bayrak |
 |---|---|---|---|---|---|---|---|
-| **MU** | core_positions | 738.38 | 762.35 | 3.25 | 748.08-763.88 | 07:50 | GAP_UP |
-| **COHR** | optics | 252.04 | 259.41 | 2.92 | 256.0-259.8 | 07:45 | GAP_UP |
-| **LITE** | optics | 574.67 | 590.0 | 2.67 | 582.5-591.41 | 07:45 | GAP_UP |
-| **AAOI** | optics | 32.95 | 33.79 | 2.55 | 33.2-33.79 | 07:45 | GAP_UP |
-| **SNDK** | memory | 86.17 | 88.35 | 2.53 | 87.02-88.68 | 07:50 | GAP_UP |
-| **NBIS** | neocloud_dc | 84.35 | 86.46 | 2.5 | 84.99-86.52 | 07:45 | GAP_UP |
-| **MRVL** | gpu_logic | 147.53 | 151.16 | 2.46 | 149.12-151.25 | 07:45 | GAP_UP |
-| **TSLA** | robotics_misc | 362.44 | 371.19 | 2.42 | 363.78-373.28 | 07:45 | GAP_UP |
-| **AVGO** | gpu_logic | 348.11 | 356.5 | 2.41 | 351.41-356.99 | 07:45 | GAP_UP |
-| **WULF** | neocloud_dc | 8.7 | 8.89 | 2.13 | 8.76-8.95 | 07:45 | GAP_UP |
-| **APLD** | neocloud_dc | 10.32 | 10.54 | 2.08 | 10.34-10.54 | 07:45 | GAP_UP |
-| **CIEN** | optics | 249.78 | 254.81 | 2.01 | 251.0-257.67 | 07:35 | GAP_UP |
-| **WDC** | memory | 315.39 | 321.45 | 1.92 | 316.32-321.6 | 07:45 |  |
-| **LRCX** | semicap | 174.46 | 177.8 | 1.91 | 175.5-177.8 | 07:45 |  |
-| **AMD** | gpu_logic | 408.37 | 416.0 | 1.87 | 410.23-416.46 | 07:45 |  |
-| **IREN** | neocloud_dc | 11.54 | 11.75 | 1.83 | 11.55-12.0 | 07:50 |  |
-| **KLAC** | semicap | 135.23 | 137.61 | 1.76 | 135.85-137.61 | 07:41 |  |
-| **CRWV** | neocloud_dc | 39.56 | 40.25 | 1.74 | 39.82-40.39 | 07:45 |  |
-| **VRT** | power | 170.56 | 173.41 | 1.67 | 171.04-173.41 | 07:45 |  |
-| **INTC** | gpu_logic | 51.83 | 52.66 | 1.61 | 52.1-52.7 | 07:45 |  |
-| **AMAT** | semicap | 297.15 | 301.83 | 1.57 | 298.68-303.0 | 07:45 |  |
-| **MSI** | defense | 554.35 | 562.81 | 1.53 | 557.47-568.02 | 07:00 |  |
-| **SOXX** | core_positions | 129.28 | 131.25 | 1.52 | 129.57-131.36 | 07:45 |  |
-| **ASML** | semicap | 1271.44 | 1290.54 | 1.5 | 1278.03-1291.8 | 07:45 |  |
-| **LUNR** | space | 9.06 | 9.2 | 1.49 | 9.09-9.24 | 07:45 |  |
-| **SMCI** | neocloud_dc | 21.19 | 21.5 | 1.46 | 21.28-21.52 | 07:45 |  |
-| **GLW** | optics | 100.25 | 101.55 | 1.3 | 100.5-101.58 | 07:40 |  |
-| **GLD** | core_positions | 335.38 | 339.67 | 1.28 | 338.28-339.76 | 07:45 |  |
-| **ASTS** | space | 23.4 | 23.69 | 1.24 | 23.32-23.7 | 07:45 |  |
-| **QQQ** | core_positions | 631.76 | 638.91 | 1.13 | 634.4-639.19 | 07:45 |  |
-| **GEV** | power | 703.87 | 711.11 | 1.03 | 708.49-712.0 | 07:35 |  |
-| **AMBA** | robotics_misc | 29.76 | 30.04 | 0.94 | 30.04-30.52 | 07:25 |  |
-| **ISRG** | robotics_misc | 410.08 | 413.9 | 0.93 | 413.9-413.9 | 07:25 |  |
-| **OKLO** | power | 18.39 | 18.22 | -0.92 | 18.02-18.62 | 07:45 |  |
-| **RKLB** | space | 56.9 | 57.4 | 0.88 | 56.75-57.5 | 07:45 |  |
-| **SPY** | core_positions | 697.39 | 703.39 | 0.86 | 700.29-703.63 | 07:45 |  |
-| **NVDA** | core_positions | 123.55 | 124.58 | 0.83 | 123.29-124.74 | 07:50 |  |
-| **V** | quality_lowai | 428.69 | 431.97 | 0.77 | 429.89-431.97 | 07:20 |  |
-| **LLY** | quality_lowai | 1362.92 | 1370.0 | 0.52 | 1363.35-1379.0 | 07:45 |  |
-| **NOC** | defense | 574.47 | 577.15 | 0.47 | 574.01-577.16 | 07:20 |  |
-| **CORZ** | neocloud_dc | 10.27 | 10.31 | 0.44 | 10.19-10.31 | 07:38 |  |
-| **RTX** | defense | 205.12 | 206.0 | 0.43 | 206.0-206.0 | 04:00 |  |
-| **CEG** | power | 235.72 | 236.66 | 0.4 | 235.41-237.68 | 07:42 |  |
-| **TSM** | gpu_logic | 323.12 | 324.32 | 0.37 | 319.75-324.71 | 07:45 |  |
-| **CME** | quality_lowai | 314.93 | 315.99 | 0.34 | 315.98-315.99 | 07:00 |  |
-| **VST** | power | 127.62 | 128.0 | 0.3 | 127.6-128.9 | 07:20 |  |
-| **SPCX** | space | 146.86 | 147.11 | 0.17 | 145.5-147.44 | 07:45 |  |
 
-Premarket islem yok: LMT
+Premarket islem yok: NVDA, MU, SPY, QQQ, SOXX, GLD, SNDK, WDC, AMAT, LRCX, KLAC, ASML, AMD, AVGO, TSM, INTC, MRVL, LITE, COHR, AAOI, GLW, CIEN, CRWV, NBIS, IREN, APLD, CORZ, WULF, SMCI, VRT, GEV, CEG, VST, OKLO, RKLB, SPCX, ASTS, LUNR, MSI, RTX, NOC, LMT, ISRG, AMBA, TSLA, V, LLY, CME

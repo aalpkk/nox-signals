@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_utc": "2026-12-25T12:50:07+00:00",
-  "ny_time": "2026-12-25 07:50",
+  "generated_utc": "2026-12-25T19:03:26+00:00",
+  "ny_time": "2026-12-25 14:03",
   "premarket_window_ny": "04:00-09:30",
   "symbols_ok": 48,
   "errors": {}
@@ -153,7 +153,7 @@
   },
   "COHR": {
    "group": "optics",
-   "prev_close": 254.7,
+   "prev_close": 254.66,
    "prev_close_date": "2026-12-24",
    "pm_last": null,
    "pm_gap_pct": null,

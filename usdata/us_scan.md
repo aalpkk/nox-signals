@@ -1,6 +1,4 @@
-# NOX US tarama — 2026-12-25T20:43:44Z (48 sembol, NY seans: in_session)
-
-> Seans içi koşu: son günlük bar KISMİ — 1g% ve HacimX gün sonu değildir.
+# NOX US tarama — 2026-12-26T00:06:28Z (48 sembol, NY seans: post_close)
 
 
 ## SINDIRME

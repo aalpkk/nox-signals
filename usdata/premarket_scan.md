@@ -1,8 +1,54 @@
-# NOX US PREMARKET — 2026-12-25 14:03 ET (0/48 sembolde islem)
+# NOX US PREMARKET — 2026-12-28 07:50 ET (46/48 sembolde islem)
 
-Gap referansi: onceki seans (?) kapanisi. |gap| >= 2.0% isaretli. Yahoo premarket hacim vermez.
+Gap referansi: onceki seans (2026-12-24) kapanisi. |gap| >= 2.0% isaretli. Yahoo premarket hacim vermez.
 
 | Sem | Grup | Onceki kapanis | PM son | GAP% | PM aralik | Son bar (ET) | Bayrak |
 |---|---|---|---|---|---|---|---|
+| **SMCI** | neocloud_dc | 27.38 | 25.95 | -5.22 | 25.84-26.3 | 07:45 | GAP_DOWN |
+| **IREN** | neocloud_dc | 13.54 | 12.91 | -4.65 | 12.89-13.08 | 07:45 | GAP_DOWN |
+| **WULF** | neocloud_dc | 10.66 | 10.17 | -4.57 | 10.15-10.46 | 07:45 | GAP_DOWN |
+| **NBIS** | neocloud_dc | 94.65 | 90.48 | -4.41 | 90.2-91.2 | 07:45 | GAP_DOWN |
+| **CRWV** | neocloud_dc | 56.55 | 54.19 | -4.17 | 53.73-54.48 | 07:45 | GAP_DOWN |
+| **SNDK** | memory | 87.13 | 83.52 | -4.15 | 83.12-84.13 | 07:45 | GAP_DOWN |
+| **ASTS** | space | 27.88 | 26.72 | -4.14 | 26.6-27.0 | 07:45 | GAP_DOWN |
+| **AAOI** | optics | 32.08 | 30.77 | -4.09 | 30.62-31.06 | 07:45 | GAP_DOWN |
+| **APLD** | neocloud_dc | 11.64 | 11.2 | -3.78 | 11.12-11.31 | 07:45 | GAP_DOWN |
+| **LITE** | optics | 628.0 | 604.7 | -3.71 | 603.2-611.28 | 07:40 | GAP_DOWN |
+| **CIEN** | optics | 266.77 | 256.86 | -3.71 | 256.74-259.98 | 07:45 | GAP_DOWN |
+| **COHR** | optics | 254.7 | 245.38 | -3.66 | 243.9-247.3 | 07:45 | GAP_DOWN |
+| **OKLO** | power | 20.6 | 19.89 | -3.42 | 19.86-20.08 | 07:45 | GAP_DOWN |
+| **MU** | core_positions | 757.02 | 732.13 | -3.29 | 728.15-738.0 | 07:45 | GAP_DOWN |
+| **WDC** | memory | 358.02 | 346.25 | -3.29 | 345.33-348.5 | 07:45 | GAP_DOWN |
+| **AMBA** | robotics_misc | 33.03 | 32.0 | -3.12 | 32.0-32.3 | 07:00 | GAP_DOWN |
+| **LUNR** | space | 10.03 | 9.72 | -3.09 | 9.71-9.82 | 07:45 | GAP_DOWN |
+| **MRVL** | gpu_logic | 159.31 | 154.5 | -3.02 | 153.82-155.77 | 07:45 | GAP_DOWN |
+| **KLAC** | semicap | 138.66 | 134.71 | -2.85 | 134.02-135.9 | 07:50 | GAP_DOWN |
+| **GLW** | optics | 106.24 | 103.25 | -2.81 | 103.1-104.13 | 07:45 | GAP_DOWN |
+| **CORZ** | neocloud_dc | 11.42 | 11.1 | -2.8 | 11.03-11.21 | 07:47 | GAP_DOWN |
+| **AMD** | gpu_logic | 479.19 | 466.75 | -2.6 | 464.93-470.0 | 07:45 | GAP_DOWN |
+| **VRT** | power | 184.46 | 179.85 | -2.5 | 178.28-180.96 | 07:45 | GAP_DOWN |
+| **RKLB** | space | 55.99 | 54.61 | -2.47 | 54.45-55.0 | 07:49 | GAP_DOWN |
+| **LRCX** | semicap | 178.0 | 173.85 | -2.33 | 173.52-175.48 | 07:46 | GAP_DOWN |
+| **GEV** | power | 812.11 | 793.5 | -2.29 | 790.99-797.21 | 07:36 | GAP_DOWN |
+| **INTC** | gpu_logic | 56.62 | 55.37 | -2.21 | 55.13-55.65 | 07:45 | GAP_DOWN |
+| **VST** | power | 148.83 | 145.57 | -2.19 | 145.24-146.07 | 07:20 | GAP_DOWN |
+| **AMAT** | semicap | 296.6 | 290.23 | -2.15 | 289.2-292.48 | 07:45 | GAP_DOWN |
+| **SOXX** | core_positions | 141.0 | 138.07 | -2.08 | 137.63-138.83 | 07:45 | GAP_DOWN |
+| **NVDA** | core_positions | 140.7 | 138.33 | -1.69 | 137.5-138.45 | 07:45 |  |
+| **TSLA** | robotics_misc | 392.83 | 386.35 | -1.65 | 384.0-386.37 | 07:45 |  |
+| **LMT** | defense | 624.34 | 634.54 | 1.63 | 630.99-636.2 | 07:15 |  |
+| **CEG** | power | 279.42 | 276.0 | -1.22 | 275.83-277.63 | 07:39 |  |
+| **NOC** | defense | 583.5 | 590.53 | 1.2 | 588.92-591.14 | 07:05 |  |
+| **GLD** | core_positions | 332.85 | 328.94 | -1.17 | 328.78-330.18 | 07:45 |  |
+| **TSM** | gpu_logic | 346.38 | 342.85 | -1.02 | 341.8-344.31 | 07:45 |  |
+| **QQQ** | core_positions | 679.4 | 673.49 | -0.87 | 672.76-675.0 | 07:45 |  |
+| **AVGO** | gpu_logic | 396.01 | 393.5 | -0.63 | 391.77-395.25 | 07:45 |  |
+| **SPY** | core_positions | 739.52 | 735.41 | -0.56 | 735.09-736.7 | 07:45 |  |
+| **ISRG** | robotics_misc | 437.5 | 439.81 | 0.53 | 439.0-439.99 | 06:15 |  |
+| **SPCX** | space | 154.72 | 154.0 | -0.46 | 152.3-154.51 | 07:45 |  |
+| **RTX** | defense | 211.8 | 212.73 | 0.44 | 212.3-215.8 | 07:25 |  |
+| **LLY** | quality_lowai | 1349.88 | 1355.0 | 0.38 | 1355.0-1361.3 | 07:40 |  |
+| **V** | quality_lowai | 448.49 | 447.93 | -0.12 | 447.29-448.5 | 07:30 |  |
+| **ASML** | semicap | 1342.0 | 1340.89 | -0.08 | 1337.01-1345.83 | 07:48 |  |
 
-Premarket islem yok: NVDA, MU, SPY, QQQ, SOXX, GLD, SNDK, WDC, AMAT, LRCX, KLAC, ASML, AMD, AVGO, TSM, INTC, MRVL, LITE, COHR, AAOI, GLW, CIEN, CRWV, NBIS, IREN, APLD, CORZ, WULF, SMCI, VRT, GEV, CEG, VST, OKLO, RKLB, SPCX, ASTS, LUNR, MSI, RTX, NOC, LMT, ISRG, AMBA, TSLA, V, LLY, CME
+Premarket islem yok: MSI, CME

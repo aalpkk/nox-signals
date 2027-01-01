@@ -1,4 +1,4 @@
-# NOX US PREMARKET — 2027-01-01 07:50 ET (0/48 sembolde islem)
+# NOX US PREMARKET — 2027-01-01 15:32 ET (0/48 sembolde islem)
 
 Gap referansi: onceki seans (?) kapanisi. |gap| >= 2.0% isaretli. Yahoo premarket hacim vermez.
 

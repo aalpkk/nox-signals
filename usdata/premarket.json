@@ -1,7 +1,7 @@
 {
  "meta": {
-  "generated_utc": "2027-01-01T12:50:06+00:00",
-  "ny_time": "2027-01-01 07:50",
+  "generated_utc": "2027-01-01T20:32:35+00:00",
+  "ny_time": "2027-01-01 15:32",
   "premarket_window_ny": "04:00-09:30",
   "symbols_ok": 48,
   "errors": {}
@@ -9,7 +9,7 @@
  "symbols": {
   "NVDA": {
    "group": "core_positions",
-   "prev_close": 134.78,
+   "prev_close": 134.84,
    "prev_close_date": "2026-12-31",
    "pm_last": null,
    "pm_gap_pct": null,
@@ -89,7 +89,7 @@
   },
   "KLAC": {
    "group": "semicap",
-   "prev_close": 134.29,
+   "prev_close": 134.18,
    "prev_close_date": "2026-12-31",
    "pm_last": null,
    "pm_gap_pct": null,
@@ -329,7 +329,7 @@
   },
   "NOC": {
    "group": "defense",
-   "prev_close": 586.05,
+   "prev_close": 586.04,
    "prev_close_date": "2026-12-31",
    "pm_last": null,
    "pm_gap_pct": null,

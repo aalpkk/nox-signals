@@ -1,4 +1,4 @@
-# NOX US FULL SCAN — 2027-01-01 20:18Z
+# NOX US FULL SCAN — 2027-01-01 20:36Z
 Taranan: 1984 likit sembol (fiyat>$3.0, $hacim>20M)
 
 ## EN COK YUKSELENLER
